@@ -1,0 +1,27 @@
+{
+	"name": "cek-kerja",
+	"version": "0.0.1",
+	"private": true,
+	"type": "module",
+	"scripts": {
+		"build": "vite build",
+		"dev": "vite dev",
+		"format": "prettier --write .",
+		"lint": "prettier --check .",
+		"prepare": "svelte-kit sync || echo ''",
+		"preview": "vite preview"
+	},
+	"devDependencies": {
+		"@hyperz111/prettier-config": "^1.1.0",
+		"@sveltejs/adapter-auto": "^7.0.1",
+		"@sveltejs/kit": "^2.57.0",
+		"@sveltejs/vite-plugin-svelte": "^7.0.0",
+		"@tailwindcss/typography": "^0.5.19",
+		"@tailwindcss/vite": "^4.2.2",
+		"prettier": "^3.8.1",
+		"prettier-plugin-tailwindcss": "^0.7.2",
+		"svelte": "^5.55.2",
+		"tailwindcss": "^4.2.2",
+		"vite": "^8.0.7"
+	}
+}
