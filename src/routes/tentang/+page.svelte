@@ -4,8 +4,8 @@
 	ini bertujuan untuk memberikan kesempatan kepada para pengangguran di Indonesia supaya mendapatkan pekerjaan yang diinginkan.
 </p>
 <p>
-	<b class="font-bold">Cekerja</b> menggunakan data dari <a href="" class="link">API TheirStack</a> yang menyediakan data-data
-	loker yang tersedia. Data-data tersebut akan kami perbarui secara berkala.
+	<b class="font-bold">Cekerja</b> menggunakan data dari <a href="https://theirstack.com/en/docs/api-reference/jobs/search_jobs_v1" class="link">API TheirStack</a> yang menyediakan data-data
+	loker yang tersedia. Data-data tersebut akan kami coba perbarui secara berkala.
 </p>
 
 <style lang="postcss">
