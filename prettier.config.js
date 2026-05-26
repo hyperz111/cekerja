@@ -1,4 +1,4 @@
-import config from "@hyperz111/prettier-config";
+import config from "@hyperz111/prettier-config/svelte";
 import * as tailwindcss from "prettier-plugin-tailwindcss";
 
 export default {

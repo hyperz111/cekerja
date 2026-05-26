@@ -7,6 +7,7 @@
 		"build": "vite build",
 		"dev": "vite dev",
 		"format": "prettier --write .",
+		"generate": "node --env-file-if-exists=.env scripts/generate-data.js",
 		"lint": "prettier --check .",
 		"prepare": "svelte-kit sync || echo ''",
 		"preview": "vite preview"
