@@ -32,7 +32,7 @@
 <div class="mb-5 flex flex-col gap-1">
 	<input
 		type="text"
-		on:input={handleSearch}
+		oninput={handleSearch}
 		class="w-full rounded-2xl border-2 border-neutral-600 bg-gray-50 p-2"
 		placeholder="Cari..." />
 
