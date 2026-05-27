@@ -1,4 +1,5 @@
 <script>
+	import Head from "$components/Head.svelte";
 	import data from "$lib/data.json";
 
 	let results = $state(data);
@@ -28,6 +29,10 @@
 		}, 300);
 	};
 </script>
+
+<svelte:head>
+	<Head title="Loker" description="Daftar loker di Indonesia" />
+</svelte:head>
 
 <div class="mb-5 flex flex-col gap-1">
 	<input

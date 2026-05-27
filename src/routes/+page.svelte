@@ -1,3 +1,11 @@
+<script>
+	import Head from "$components/Head.svelte";
+</script>
+
+<svelte:head>
+	<Head title="Cekerja" description="Situs Web yang berisi daftar loker yang tersedia di Indonesia." />
+</svelte:head>
+
 <div class="flex flex-col items-center text-center *:my-2">
 	<h1 class="text-5xl font-extrabold">Cekerja</h1>
 	<p>Daftar loker yang tersedia di Indonesia.</p>

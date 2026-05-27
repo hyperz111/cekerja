@@ -1,4 +1,6 @@
 <script>
+	import Head from "$components/Head.svelte";
+
 	let { data } = $props();
 
 	const employmentStatusesMappings = {
@@ -9,6 +11,13 @@
 		temporary: "Sementara",
 	};
 </script>
+
+<svelte:head>
+	<Head
+		title="{data.job.job_title} oleh {data.job.company_object.name}"
+		description="Loker {data.job.job_title} dari {data.job.company_object.name}"
+		type="article" />
+</svelte:head>
 
 <article class="flex flex-col gap-3 border-2 border-black p-5 md:flex-row">
 	<aside class="flex w-full max-w-xs flex-col gap-3">

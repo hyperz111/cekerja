@@ -1,8 +1,11 @@
 <script>
+	import Head from "$components/Head.svelte";
 	import { page } from "$app/state";
 </script>
 
-<svelte:head></svelte:head>
+<svelte:head>
+	<Head title="{page.status} {page.error.message}" description="Maaf, telah terjadi kesalahan" />
+</svelte:head>
 
 <section class="flex items-center justify-center">
 	<div class="text-center">

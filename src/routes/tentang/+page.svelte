@@ -1,3 +1,11 @@
+<script>
+	import Head from "$components/Head.svelte";
+</script>
+
+<svelte:head>
+	<Head title="Tentang" description="Tentang Situs Web Cekerja" />
+</svelte:head>
+
 <h1 class="mb-4 text-5xl font-extrabold">Tentang</h1>
 <p>
 	<b class="font-bold">Cekerja</b> adalah situs web untuk menampilkan beberapa daftar loker yang tersedia di Indonesia. Situs web

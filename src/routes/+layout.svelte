@@ -1,11 +1,12 @@
 <script>
 	import "./layout.css";
-	import favicon from "$lib/assets/favicon.svg";
 
 	let { children } = $props();
 </script>
 
-<svelte:head><link rel="icon" href={favicon} /></svelte:head>
+<svelte:head>
+	<link rel="icon" href="/icon.jpg" />
+</svelte:head>
 
 <nav class="flex justify-between bg-gray-600 px-6 py-3 text-white">
 	<a href="/" class="font-extrabold">Cekerja</a>
