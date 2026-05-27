@@ -22,6 +22,9 @@
 	kami. Kemudian kami menggunakan <a href="https://svelte.dev/docs/kit/introduction" class="link">SvelteKit</a> sebagai
 	<i class="italic">tech stack</i> kami.
 </p>
+<p>
+	Untuk logo situs web, kami ambil dari <a href="https://pin.it/3Gzs1fH2t" class="link">sini</a>.
+</p>
 
 <style lang="postcss">
 	@reference "tailwindcss";
