@@ -8,6 +8,6 @@
 		<br />
 		~ seorang anonim ~
 	</p>
-	<img class="shadow shadow-gray-500" src="/homepage-sticker.jpg" alt="Stiker para pengangguran" />
+	<img class="shadow-xl shadow-gray-500" src="/homepage-sticker.jpg" alt="Stiker para pengangguran" />
 	<a href="/loker" class="bg-gray-700 p-3 text-white hover:bg-gray-600">Lihat Daftar Loker</a>
 </div>
