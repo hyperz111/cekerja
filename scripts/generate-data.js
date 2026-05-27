@@ -21,7 +21,7 @@ fetch("https://api.theirstack.com/v1/jobs/search", {
 		try {
 			const content = await fs.readFile(DESTINATION);
 			const old = JSON.parse(content);
-			const all = [...data, old].filter(
+			const all = [...data, ...old].filter(
 				(item, index, array) => array.findIndex((member) => member.id === item.id) === index,
 			);
 			return all.slice(-50);
