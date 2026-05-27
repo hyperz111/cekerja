@@ -26,6 +26,18 @@
 		</div>
 
 		<div>
+			<h3 class="text-xl font-semibold">Tanggal Posting</h3>
+			<p class="text-gray-600">
+				{new Date(data.job.date_posted).toLocaleDateString("id-ID", {
+					weekday: "long",
+					year: "numeric",
+					month: "long",
+					day: "numeric",
+				})}
+			</p>
+		</div>
+
+		<div>
 			<h3 class="text-xl font-semibold">Tautan</h3>
 			<a href={data.job.url} class="link break-words">{new URL(data.job.url).hostname}</a>
 		</div>
