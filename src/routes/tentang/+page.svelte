@@ -8,6 +8,12 @@
 	<a href="https://theirstack.com/en/docs/api-reference/jobs/search_jobs_v1" class="link">API TheirStack</a> yang menyediakan data-data
 	loker yang tersedia. Data-data tersebut akan kami coba perbarui secara berkala.
 </p>
+<p>
+	<b class="font-bold">Cekerja</b> menggunakan <a href="https://netlify.com" class="link">Netlify</a> sebagai sarana
+	<i class="italic">hosting</i>
+	kami. Kemudian kami menggunakan <a href="https://svelte.dev/docs/kit/introduction" class="link">SvelteKit</a> sebagai
+	<i class="italic">tech stack</i> kami.
+</p>
 
 <style lang="postcss">
 	@reference "tailwindcss";
